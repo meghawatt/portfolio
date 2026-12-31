@@ -4,9 +4,9 @@
 <meta charset="utf-8"> 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="any" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/favicon-512.png">
 <meta name="description" content="Megha Nanda, content and marketing strategist. Lead generation, GTM, SEO, AEO, website messaging and content systems. Case studies from ScrapeHero.">
 <title>Megha Nanda | Content &amp; Marketing Strategist</title>
 <!--
@@ -93,29 +93,18 @@ strong{font-weight:600}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* small recurring type */
-.tag{font-size:var(--t-xs);font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--acc)}
-h2.tag{font-family:var(--sans);line-height:1.5}
-.meta{font-size:var(--t-sm);color:var(--ink-soft)}
-.dot{margin-inline:.45em;color:var(--acc)}
 .link-arrow{display:inline-flex;align-items:center;gap:.5em;font-weight:600;font-size:var(--t-sm);letter-spacing:.01em;padding-block:.6rem;min-height:44px}
-.link-arrow::after{content:"\2192";display:inline-block;transition:transform .2s ease}
-.link-arrow:hover::after{transform:translateX(5px)}
-.link-arrow[target]::after{content:"\2197"}
+.link-arrow[target]::after{content:"\2197";display:inline-block;transition:transform .2s ease}
 .link-arrow[target]:hover::after{transform:translate(3px,-3px)}
-.link-back::after{content:none}
-.link-back::before{content:"\2190";display:inline-block;transition:transform .2s ease}
-.link-back:hover::before{transform:translateX(-5px)}
 
 /* buttons: the fill sweeps in from the left on hover */
 .btn{display:inline-flex;align-items:center;gap:.6em;min-height:48px;padding:.75rem 1.4rem;color:var(--paper-hi);
   font-weight:600;font-size:var(--t-sm);letter-spacing:.02em;text-decoration:none;border:1.5px solid var(--ink);
   background:linear-gradient(var(--acc),var(--acc)) no-repeat left / 0% 100%,var(--ink);
   transition:background-size .28s ease,border-color .28s ease,transform .12s ease}
-.btn::after{content:"\2193";display:inline-block;transition:transform .22s ease}
 .btn:hover{background-size:100% 100%,auto;border-color:var(--acc)}
-.btn:hover::after{transform:translateY(3px)}
 .btn:active{transform:translate(1px,1px)}
-.btn--ext::after,.btn--light::after{content:"\2197"}
+.btn--ext::after,.btn--light::after{content:"\2197";display:inline-block;transition:transform .22s ease}
 .btn--ext:hover::after,.btn--light:hover::after{transform:translate(3px,-3px)}
 .btn--light{color:var(--ink);border-color:var(--paper-hi);background:linear-gradient(var(--pale),var(--pale)) no-repeat left / 0% 100%,var(--paper-hi)}
 .btn--light:hover{border-color:var(--pale)}
@@ -134,7 +123,7 @@ h2.tag{font-family:var(--sans);line-height:1.5}
 .mast{border-bottom:1.5px solid var(--ink)}
 .mast-in{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 2rem;padding-block:1.2rem 1rem}
 .mast-name{font-family:var(--serif);font-size:1.55rem;font-weight:400;letter-spacing:-.01em;text-decoration:none;line-height:1.1}
-.mast-name small{font-family:var(--sans);font-size:var(--t-xs);font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);margin-left:.75rem;white-space:nowrap}
+.mast-name small{font-family:var(--sans);font-size:var(--t-sm);font-weight:400;color:var(--ink-soft);margin-left:.75rem;white-space:nowrap}
 .mast nav ul{display:flex;flex-wrap:wrap;gap:0 1.7rem}
 .mast nav a{display:inline-flex;align-items:center;min-height:44px;font-size:var(--t-sm);font-weight:600;letter-spacing:.02em;text-decoration:none;border-bottom:2px solid transparent;transition:border-color .18s ease}
 .mast nav a:hover{border-bottom-color:var(--rule)}
@@ -158,26 +147,16 @@ h2.tag{font-family:var(--sans);line-height:1.5}
 .lspot{fill:var(--pale);opacity:.85}
 .lstem{stroke:#F3DDD6;stroke-width:2.2;fill:none;stroke-linecap:round}
 .lanther,.leye{fill:var(--ochre)}
-.glance-card{position:relative;z-index:1;background:var(--paper-hi);border:1.5px solid var(--ink);padding:1.5rem 1.6rem 1.6rem;box-shadow:7px 7px 0 var(--shade);transition:transform .2s ease,box-shadow .2s ease}
-.glance-card:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--shade)}
-.glance-card h2{font-family:var(--sans);font-size:var(--t-xs);font-weight:600;letter-spacing:.09em;text-transform:uppercase;line-height:1.5;color:var(--acc);padding-bottom:.8rem;border-bottom:1px solid var(--ink)}
+.glance-card{position:relative;z-index:1;background:var(--paper-hi);border:1.5px solid var(--ink);padding:1.5rem 1.6rem 1.6rem;box-shadow:7px 7px 0 var(--shade)}
+.glance-card h2{font-size:var(--t-lg);margin-bottom:.4rem}
 .glance-card dl{display:grid}
-.glance-card .row{display:grid;grid-template-columns:5.6rem minmax(0,1fr);gap:.9rem;padding-block:.85rem;border-bottom:1px solid var(--rule);font-size:var(--t-sm);line-height:1.45}
-.glance-card .row:last-child{border-bottom:0;padding-bottom:0}
+.glance-card .row{display:grid;grid-template-columns:5.6rem minmax(0,1fr);gap:.9rem;padding-block:.55rem;font-size:var(--t-sm);line-height:1.45}
 .glance-card dt{color:var(--ink-soft)}
 .glance-card dd{font-weight:500}
 
 /* figures */
-.figures{position:relative;padding-block:0 clamp(4rem,8vw,7rem)}
-.figures-head{border-top:1.5px solid var(--ink);padding-top:.9rem}
-.fig-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:2.25rem}
-.fig-list li{display:grid;gap:.75rem;align-content:start;padding:.25rem clamp(1.1rem,2.4vw,2.1rem);border-left:1px solid var(--rule)}
-.fig-list li:first-child{border-left:0;padding-left:0}
 .fig-num{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,3.7vw,3.1rem);line-height:1;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
 .fig-num .arrow{color:var(--acc)}
-.fig-cap{font-size:var(--t-sm);line-height:1.5;color:var(--ink-soft)}
-.fig-cap strong{color:var(--ink)}
-.fig-list .link-arrow{padding-block:.2rem;min-height:32px;justify-self:start;color:var(--acc)}
 
 /* section heads */
 .sec-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:.75rem 3rem;align-items:end;padding-bottom:clamp(2.25rem,4.5vw,3.75rem)}
@@ -198,9 +177,8 @@ h2.tag{font-family:var(--sans);line-height:1.5}
 .spreads{display:grid;gap:clamp(4.5rem,9vw,8rem)}
 .spread{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(1.5rem,3.5vw,3.5rem);row-gap:1.5rem;align-items:center}
 .spread-block{grid-column:1 / span 5;background-color:var(--k);background-image:var(--k-grain);color:var(--k-ink);padding:clamp(1.6rem,3vw,2.6rem);min-height:clamp(14rem,25vw,20rem);
-  display:grid;align-content:space-between;gap:2rem;box-shadow:9px 9px 0 var(--shade);transition:transform .22s ease,box-shadow .22s ease}
+  display:grid;align-content:end;gap:2rem;box-shadow:9px 9px 0 var(--shade);transition:transform .22s ease,box-shadow .22s ease}
 .spread:hover .spread-block{transform:translate(-4px,-4px);box-shadow:13px 13px 0 var(--ink)}
-.spread-block .tag{color:inherit;opacity:.92}
 .spread-stat{font-family:var(--serif);font-weight:400;font-size:clamp(3.2rem,8vw,6.2rem);line-height:.9;letter-spacing:-.03em;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
 .spread-stat-cap{font-size:var(--t-sm);line-height:1.45;max-width:18rem;margin-top:.5rem}
 .spread-body{grid-column:6 / span 7;display:grid;gap:1.15rem;justify-items:start}
@@ -208,17 +186,14 @@ h2.tag{font-family:var(--sans);line-height:1.5}
 .spread-body h3 a{text-decoration:none;background:linear-gradient(var(--acc),var(--acc)) no-repeat left bottom / 0% 3px;transition:background-size .3s ease}
 .spread-body h3 a::after{content:"";position:absolute;inset:0;z-index:2}
 .spread:hover .spread-body h3 a{background-size:100% 3px}
-.spread:hover .link-arrow::after{transform:translateX(5px)}
 .spread-sum{font-size:var(--t-lg);line-height:1.5;max-width:35rem}
-.spread-results{display:grid;gap:.4rem;font-size:var(--t-sm);border-left:3px solid var(--k);padding-left:.9rem;max-width:35rem}
+.spread-results{display:grid;gap:.4rem;font-size:var(--t-sm);max-width:35rem}
 .spread--flip .spread-block{grid-column:8 / span 5;grid-row:1;margin-top:clamp(0rem,4vw,3.5rem)}
 .spread--flip .spread-body{grid-column:1 / span 7;grid-row:1}
 .spread--panel{background-color:var(--blue);background-image:var(--grain);padding:clamp(1.75rem,4.5vw,3.75rem);margin-inline:calc(var(--gutter) * -.5);align-items:end;box-shadow:9px 9px 0 var(--shade);transition:transform .22s ease,box-shadow .22s ease}
 .spread--panel:hover{transform:translate(-4px,-4px);box-shadow:13px 13px 0 var(--ink)}
 .spread--panel .spread-body{grid-column:1 / span 7}
 .spread--panel .spread-body h3 a{background-image:linear-gradient(var(--ink),var(--ink))}
-.spread--panel .spread-results{border-left-color:var(--ink)}
-.spread--panel .tag,.spread--panel .meta,.spread--panel .dot{color:var(--ink)}
 .spread--panel .spread-aside{grid-column:9 / span 4;display:grid;gap:.6rem;border-top:1.5px solid var(--ink);padding-top:1rem}
 .spread--slim{align-items:start;border-top:1.5px solid var(--ink);padding-top:2rem}
 .spread--slim .spread-body{grid-column:1 / span 7}
@@ -229,11 +204,11 @@ h2.tag{font-family:var(--sans);line-height:1.5}
 
 /* capability index */
 .index{border-top:1.5px solid var(--ink)}
-.index li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,3fr);gap:.4rem 2rem;align-items:baseline;padding-block:1.3rem;border-bottom:1px solid var(--rule);transition:padding .2s ease}
+.index li{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,3fr);gap:.4rem 2rem;align-items:baseline;padding-block:1.3rem;border-bottom:1px solid var(--rule)}
 .index h3{font-size:var(--t-xl);line-height:1.15;transition:color .2s ease}
-.index li:hover{padding-left:.5rem}
 .index li:hover h3{color:var(--acc)}
-.index li:hover .link-arrow::after{transform:translateX(5px)}
+.index .link-arrow::after{content:"";position:absolute;inset:0}
+.index li:hover .link-arrow{text-decoration-thickness:3px}
 .index p{font-size:var(--t-sm);color:var(--ink-soft)}
 .index .link-arrow{padding-block:0;min-height:0;justify-self:start;color:var(--acc)}
 
@@ -242,6 +217,7 @@ h2.tag{font-family:var(--sans);line-height:1.5}
 .pull{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(1.7rem,3.6vw,2.8rem);line-height:1.16;letter-spacing:-.012em;text-wrap:balance}
 .pull::before{content:"\201C";display:block;font-style:normal;font-size:2.4em;line-height:.6;color:var(--acc);height:.45em}
 .quote-grid cite,.cite{display:block;margin-top:1.1rem;font-style:normal;font-size:var(--t-sm);color:var(--ink-soft)}
+.about-prev h2{font-size:var(--t-xl)}
 .about-prev{display:grid;gap:.8rem;border-top:1.5px solid var(--ink);padding-top:1rem;justify-items:start}
 
 /* published work */
@@ -256,47 +232,43 @@ h2.tag{font-family:var(--sans);line-height:1.5}
 /* case studies */
 .case-head{background-color:var(--k);background-image:var(--k-grain);color:var(--k-ink);border-bottom:1.5px solid var(--ink)}
 .case-head .wrap{display:grid;gap:1.25rem;padding-block:clamp(1.5rem,3vw,2.25rem) clamp(2.5rem,6vw,4.25rem);justify-items:start}
-.case-head .tag{color:inherit}
 .case-head h1{font-size:clamp(2.3rem,5.4vw,4.3rem);letter-spacing:-.02em;max-width:18ch}
 .standfirst{font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.5;max-width:42rem}
 .case-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem 2rem;width:100%;border-top:1px solid currentColor;padding-top:1.1rem;margin-top:1rem;font-size:var(--t-sm);line-height:1.4}
-.case-meta dt{font-size:var(--t-xs);font-weight:600;letter-spacing:.09em;text-transform:uppercase;opacity:.85;margin-bottom:.25rem}
+.case-meta dt{opacity:.85;margin-bottom:.25rem}
 .case-meta dd{font-weight:500}
 .case-body{display:grid;gap:clamp(2.75rem,6vw,4.5rem);padding-block:clamp(2.5rem,6vw,4.25rem) clamp(3.5rem,7vw,6rem)}
 .results{display:grid;gap:1rem}
-.results h2{font-family:var(--sans);font-size:var(--t-xs);font-weight:600;letter-spacing:.09em;text-transform:uppercase;line-height:1.5;color:var(--acc)}
+.results h2{font-size:var(--t-xl)}
 .results ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
 .results--4 ul{grid-template-columns:repeat(4,minmax(0,1fr))}
-.results li{display:grid;gap:.55rem;align-content:start;padding:1.5rem clamp(.9rem,2vw,1.6rem);border-left:1px solid var(--rule)}
-.results li:first-child{border-left:0;padding-left:0}
+.results li{display:grid;gap:.55rem;align-content:start;padding:1.5rem clamp(.9rem,2vw,1.6rem) 1.5rem 0}
 .results .fig-num{font-size:clamp(2rem,3.6vw,3rem)}
 .results p:not(.fig-num){font-size:var(--t-sm);line-height:1.45}
 .small-print{font-size:var(--t-sm);color:var(--ink-soft);max-width:44rem}
-.case-sec{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:1rem clamp(1.5rem,4vw,3.5rem);align-items:start;border-top:1px solid var(--rule);padding-top:2rem}
+.case-sec{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:1rem clamp(1.5rem,4vw,3.5rem);align-items:start}
 .case-sec > h2{font-size:var(--t-xl);line-height:1.14}
 .case-copy{display:grid;gap:1.15rem;max-width:41rem;min-width:0}
 ul.dash{display:grid;gap:.65rem}
 ul.dash li{padding-left:1.25rem;position:relative}
 ul.dash li::before{content:"";position:absolute;left:0;top:.72em;width:.6rem;height:2px;background:var(--k,var(--acc))}
 .case-copy h3{font-family:var(--sans);font-size:var(--t-base);font-weight:600;letter-spacing:0;line-height:1.3}
-.case-pull{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.22;border-left:3px solid var(--k);padding-left:1.1rem;text-wrap:balance}
+.case-pull{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.22;text-wrap:balance}
 .types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1.5px solid var(--ink)}
-.types li{display:grid;gap:.35rem;align-content:start;padding:1.15rem 1.25rem 1.25rem 0;border-bottom:1px solid var(--rule)}
-.types li:nth-child(even){padding-left:1.25rem;border-left:1px solid var(--rule)}
+.types li{display:grid;gap:.35rem;align-content:start;padding:1.15rem 1.5rem .5rem 0}
 .types p{font-size:var(--t-sm);line-height:1.5}
-.types .tag{color:var(--olive)}
+.types .stage{font-family:var(--serif);font-style:italic;font-size:var(--t-base);color:var(--olive)}
 .steps{counter-reset:s;display:grid;gap:0;border-top:1.5px solid var(--ink)}
 .steps li{counter-increment:s;display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:.75rem;padding-block:1rem;border-bottom:1px solid var(--rule)}
 .steps li::before{content:counter(s);font-family:var(--serif);font-size:1.5rem;line-height:1.1;color:var(--k-num,var(--blue-deep));font-variant-numeric:lining-nums}
 .steps strong{display:block}
 .pipe{display:flex;flex-wrap:wrap;gap:.5rem .35rem;align-items:center;font-size:var(--t-sm);font-weight:500}
 .pipe li{display:inline-flex;align-items:center;gap:.35rem}
-.pipe li span{border:1.5px solid var(--ink);background:var(--paper-hi);padding:.3rem .6rem}
 .pipe li:not(:last-child)::after{content:"\2192";color:var(--olive)}
 .tbl-wrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:var(--t-sm);line-height:1.45;min-width:30rem}
 th,td{text-align:left;vertical-align:top;padding:.8rem .9rem .8rem 0;border-bottom:1px solid var(--rule)}
-thead th{font-size:var(--t-xs);font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1.5px solid var(--ink)}
+thead th{font-weight:600;color:var(--ink-soft);border-bottom:1.5px solid var(--ink)}
 td:first-child{font-weight:600;white-space:nowrap}
 .pillars{display:grid;border-top:1.5px solid var(--ink)}
 .pillars > div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:.2rem 1.25rem;padding-block:.85rem;border-bottom:1px solid var(--rule);font-size:var(--t-sm)}
@@ -304,7 +276,7 @@ td:first-child{font-weight:600;white-space:nowrap}
 .case-next{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;border-top:1.5px solid var(--ink);padding-top:1.25rem}
 .case-next a{font-family:var(--serif);font-size:var(--t-xl);text-decoration:none}
 .case-next a:hover{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:3px}
-.case-next small{display:block;font-family:var(--sans);font-size:var(--t-xs);font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:.2rem}
+.case-next small{display:block;font-family:var(--sans);font-size:var(--t-sm);color:var(--ink-soft);margin-bottom:.2rem}
 
 /* about + resume */
 .page-head{position:relative;padding-block:clamp(3rem,7vw,5.5rem) clamp(2rem,4vw,3.25rem);display:grid;gap:1.25rem;justify-items:start}
@@ -313,13 +285,13 @@ td:first-child{font-weight:600;white-space:nowrap}
 .page-head h1{font-size:clamp(2.3rem,5.6vw,4.5rem);letter-spacing:-.02em;max-width:17ch}
 .page-head h1 em{color:var(--acc)}
 .about-lead{font-size:var(--t-lg);line-height:1.5}
-.res-role{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:1rem clamp(1.5rem,4vw,3.5rem);border-top:1px solid var(--rule);padding-top:2rem;align-items:start}
+.res-role{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:1rem clamp(1.5rem,4vw,3.5rem);align-items:start}
 .res-role > header{display:grid;gap:.3rem}
 .res-role h3{font-size:var(--t-xl);line-height:1.14}
 .res-role .org{font-size:var(--t-sm);font-weight:600;color:var(--acc)}
 .res-role .when{font-size:var(--t-sm);color:var(--ink-soft)}
 .res-copy{display:grid;gap:1.35rem;max-width:43rem;font-size:.98rem;min-width:0}
-.res-copy h4{font-size:var(--t-xs);font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:.5rem}
+.res-copy h4{font-size:var(--t-base);font-weight:600;margin-bottom:.5rem}
 .skills{display:grid;border-top:1.5px solid var(--ink)}
 .skills > div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:.2rem 1.5rem;padding-block:.85rem;border-bottom:1px solid var(--rule);font-size:var(--t-sm)}
 .skills dt{font-weight:600}
@@ -333,16 +305,14 @@ td:first-child{font-weight:600;white-space:nowrap}
 .contact-main p{max-width:34rem;color:#E9E2E0}
 .mail{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}
 .mail-addr{text-decoration:none;font-family:var(--serif);font-size:clamp(1.3rem,3.2vw,2rem);user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}
-.mail button{font:inherit;font-size:var(--t-sm);font-weight:600;color:var(--ink);background:var(--paper-hi);border:1.5px solid var(--paper-hi);padding:.5rem 1rem;min-height:44px;cursor:pointer;transition:background-color .2s ease,border-color .2s ease}
-.mail button:hover{background:var(--pale);border-color:var(--pale)}
+.mail button{font:inherit;font-size:var(--t-sm);font-weight:600;color:var(--paper-hi);background:transparent;border:1.5px solid #6B5F61;padding:.5rem 1rem;min-height:44px;cursor:pointer;transition:background-color .2s ease,border-color .2s ease}
+.mail button:hover{border-color:var(--pale);color:var(--pale)}
 .mail-status{font-size:var(--t-sm);color:#E9E2E0;min-height:1.4em}
 .contact-links{display:grid;gap:0;position:relative;z-index:1;border-top:1px solid #6B5F61}
-.contact-links a{display:flex;justify-content:space-between;align-items:center;min-height:52px;border-bottom:1px solid #6B5F61;font-weight:600;font-size:var(--t-sm);text-decoration:none;transition:color .18s ease,padding .18s ease}
-.contact-links a::after{content:"\2192";display:inline-block;transition:transform .2s ease}
-.contact-links a[target]::after{content:"\2197"}
-.contact-links a:hover{color:var(--pale);padding-left:.4rem}
-.contact-links a:hover::after{transform:translateX(5px)}
-.contact-links a[target]:hover::after{transform:translate(3px,-3px)}
+.contact-links a{display:flex;justify-content:space-between;align-items:center;min-height:52px;border-bottom:1px solid #6B5F61;font-weight:600;font-size:var(--t-sm);text-decoration:none;transition:color .18s ease}
+.contact-links a::after{content:"\2197";display:inline-block;transition:transform .2s ease}
+.contact-links a:hover{color:var(--pale)}
+.contact-links a:hover::after{transform:translate(3px,-3px)}
 .colophon{grid-column:1 / -1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 2rem;font-size:var(--t-xs);color:#C9BFC0;border-top:1px solid #6B5F61;padding-top:1rem;margin-top:1.5rem;position:relative;z-index:1}
 .bloom--foot{position:absolute;width:21rem;height:21rem;right:-9.5rem;bottom:-10.5rem;transform:rotate(-24deg);opacity:.75}
 
@@ -354,8 +324,6 @@ td:first-child{font-weight:600;white-space:nowrap}
   .glance{padding-top:clamp(5rem,18vw,8rem);max-width:30rem}
   .bloom-wrap{width:clamp(15rem,52vw,22rem);right:clamp(-8rem,-14vw,-4rem);top:-2.5rem}
   .patch--hero{width:100%;height:60%;top:auto;bottom:0}
-  .fig-list{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2.5rem}
-  .fig-list li:nth-child(odd){border-left:0;padding-left:0}
   .sec-head,.quote-grid,.contact .wrap{grid-template-columns:minmax(0,1fr)}
   .spread-block,.spread-body,.spread--flip .spread-block,.spread--flip .spread-body,.spread--panel .spread-body,.spread--panel .spread-aside,.spread--slim .spread-body,.spread--slim .spread-block{grid-column:1 / -1;grid-row:auto;margin-top:0}
   .spread-block{min-height:0}
@@ -365,23 +333,17 @@ td:first-child{font-weight:600;white-space:nowrap}
   .case-meta{grid-template-columns:repeat(2,minmax(0,1fr))}
   .case-sec,.res-role{grid-template-columns:minmax(0,1fr)}
   .results ul{grid-template-columns:minmax(0,1fr)}
-  .results li{border-left:0;padding-inline:0;border-top:1px solid var(--rule)}
-  .results li:first-child{border-top:0}
+  .results li{padding-block:.9rem;padding-right:0}
 }
 @media (max-width:34rem){
   .mast-name small{display:block;margin:.25rem 0 0}
-  .fig-list{grid-template-columns:minmax(0,1fr)}
-  .fig-list li{border-left:0;padding-inline:0}
   .types{grid-template-columns:minmax(0,1fr)}
-  .types li:nth-child(even){padding-left:0;border-left:0}
   .pillars > div,.skills > div{grid-template-columns:minmax(0,1fr)}
   .glance-card .row{grid-template-columns:4.8rem minmax(0,1fr)}
   .spread-block,.spread--panel{box-shadow:6px 6px 0 var(--shade)}
 }
 @media (hover:none){
-  .spread:hover .spread-block,.spread--panel:hover,.glance-card:hover{transform:none;box-shadow:9px 9px 0 var(--shade)}
-  .glance-card:hover{box-shadow:7px 7px 0 var(--shade)}
-  .index li:hover{padding-left:0}
+  .spread:hover .spread-block,.spread--panel:hover{transform:none;box-shadow:9px 9px 0 var(--shade)}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -446,7 +408,6 @@ td:first-child{font-weight:600;white-space:nowrap}
         <div class="cta-row">
           <a class="btn" href="#work" data-scroll="work">View selected work</a>
           <a class="link-arrow" href="#resume" data-go="resume">Read my resume</a>
-          <a class="link-arrow" href="#contact" data-scroll="contact">Get in touch</a>
         </div>
       </div>
       <aside class="glance" aria-label="At a glance">
@@ -466,67 +427,35 @@ td:first-child{font-weight:600;white-space:nowrap}
     </div>
   </div>
 
-  <section class="wrap figures" aria-labelledby="fig-h">
-    <div class="figures-head">
-      <h2 class="tag" id="fig-h">ScrapeHero, in numbers</h2>
-    </div>
-    <ul class="fig-list">
-      <li>
-        <p class="fig-num"><span data-n="10">10</span>%</p>
-        <p class="fig-cap"><strong>Of contacted founders took a call,</strong> from a lead generation system I designed and wrote the outreach for.</p>
-        <a class="link-arrow" href="#lead-gen" data-go="lead-gen">Lead generation</a>
-      </li>
-      <li>
-        <p class="fig-num">~<span data-n="20">20</span>%</p>
-        <p class="fig-cap"><strong>Lower bounce rate</strong> on high-intent pages after the website revamp. Dead clicks fell ~35%.</p>
-        <a class="link-arrow" href="#revamp" data-go="revamp">Website revamp</a>
-      </li>
-      <li>
-        <p class="fig-num">2K <span class="arrow">&rarr;</span> <span data-n="150">150</span>K</p>
-        <p class="fig-cap"><strong>Annual YouTube views,</strong> built on stat-led shorts and tutorials before any product content.</p>
-        <a class="link-arrow" href="#social" data-go="social">Social and YouTube</a>
-      </li>
-      <li>
-        <p class="fig-num">~<span data-n="7.9" data-dec="1">7.9</span>M</p>
-        <p class="fig-cap"><strong>Average monthly traffic</strong> after a Google update cut it from ~10M to ~3M. About 70% of the loss recovered.</p>
-        <a class="link-arrow" href="#content-system" data-go="content-system">Content system</a>
-      </li>
-    </ul>
-  </section>
-
   <section class="band band--rule" id="work" aria-labelledby="work-h">
     <div class="patch patch--work" aria-hidden="true"></div>
     <div class="wrap">
       <div class="sec-head">
         <h2 id="work-h" tabindex="-1">Selected work</h2>
-        <p>Three case studies and a shorter fourth, all from ScrapeHero.</p>
       </div>
 
       <div class="spreads">
 
         <article class="spread spread--panel k-leads">
           <div class="spread-body">
-            <p class="tag">GTM &amp; lead generation</p>
             <h3><a href="#lead-gen" data-go="lead-gen">An AI-startup lead generation system</a></h3>
             <p class="spread-sum">Web scraping is rarely a company’s core need, which makes buyers hard to find. I designed a way to find and score them, then wrote the outreach.</p>
             <ul class="spread-results">
               <li>~2,300 AI startups scored for fit, from 0 to 100</li>
               <li>Each one gets a likely use case and a recommended service</li>
             </ul>
-            <p class="meta">Content &amp; Marketing Strategist<span class="dot">/</span>2026</p>
             <a class="link-arrow" href="#lead-gen" data-go="lead-gen">Read the case study<span class="sr">: AI-startup lead generation system</span></a>
           </div>
           <div class="spread-aside">
-            <p class="spread-stat"><span data-n="10">10</span>%</p>
+            <p class="spread-stat">10%</p>
             <p class="spread-stat-cap">of the founders we contacted took a call</p>
           </div>
         </article>
 
         <article class="spread k-revamp">
           <div class="spread-block">
-            <p class="tag">Website &amp; conversion</p>
             <div>
-              <p class="spread-stat">~<span data-n="35">35</span>%</p>
+              <p class="spread-stat">~35%</p>
               <p class="spread-stat-cap">fewer dead clicks on high-intent pages</p>
             </div>
           </div>
@@ -537,16 +466,14 @@ td:first-child{font-weight:600;white-space:nowrap}
               <li>Bounce rate down ~20% on high-intent pages</li>
               <li>Traffic to money pages up ~25 to 30%</li>
             </ul>
-            <p class="meta">Content strategy, information architecture, UX messaging<span class="dot">/</span>Oct 2023 to Apr 2024</p>
             <a class="link-arrow" href="#revamp" data-go="revamp">Read the case study<span class="sr">: ScrapeHero website revamp</span></a>
           </div>
         </article>
 
         <article class="spread spread--flip k-system">
           <div class="spread-block">
-            <p class="tag">Content systems &amp; SEO</p>
             <div>
-              <p class="spread-stat">15&ndash;<span data-n="20">20</span></p>
+              <p class="spread-stat">15&ndash;20</p>
               <p class="spread-stat-cap">content deliverables a week, up from one article every few months</p>
             </div>
           </div>
@@ -557,20 +484,18 @@ td:first-child{font-weight:600;white-space:nowrap}
               <li>Monthly traffic back to a ~7.9M average after a Google update took it to ~3M</li>
               <li>Adopted by sister brands as their content operating system</li>
             </ul>
-            <p class="meta">Content Lead<span class="dot">/</span>Nov 2023 to present</p>
             <a class="link-arrow" href="#content-system" data-go="content-system">Read the case study<span class="sr">: ScrapeHero’s content system</span></a>
           </div>
         </article>
 
         <article class="spread spread--slim k-social">
           <div class="spread-body">
-            <p class="tag">Social &amp; video</p>
             <h3><a href="#social" data-go="social">Earning an audience before selling to it</a></h3>
             <p class="spread-sum">Scraping is a niche service with a small natural audience on social. I led with data people wanted to share and brought the product in later. Annual YouTube views went from 2K to 150K.</p>
             <a class="link-arrow" href="#social" data-go="social">Read the case study<span class="sr">: social and YouTube strategy</span></a>
           </div>
           <div class="spread-block">
-            <p class="spread-stat"><span data-n="400">400</span>K+</p>
+            <p class="spread-stat">400K+</p>
             <p class="spread-stat-cap">impressions per post on research-driven distribution with the data team</p>
           </div>
         </article>
@@ -582,8 +507,7 @@ td:first-child{font-weight:600;white-space:nowrap}
   <section class="band band--rule" aria-labelledby="idx-h">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="idx-h">What I do, and where the proof is</h2>
-        <p>The same work, sorted by skill.</p>
+        <h2 id="idx-h">What I do</h2>
       </div>
       <ul class="index">
         <li><h3>GTM and lead generation</h3><p>Lead scoring, outbound copy, messaging for new products.</p><a class="link-arrow" href="#lead-gen" data-go="lead-gen">Lead generation</a></li>
@@ -591,7 +515,7 @@ td:first-child{font-weight:600;white-space:nowrap}
         <li><h3>SEO and AEO</h3><p>Keyword research, topic clustering, intent mapping, evergreen audits, and citation-ready formats for AI search.</p><a class="link-arrow" href="#content-system" data-go="content-system">Content system</a></li>
         <li><h3>Product marketing and sales enablement</h3><p>Sales decks, battle cards, product announcements, marketplace copy, onboarding for sales reps.</p><a class="link-arrow" href="#resume" data-go="resume">Resume</a></li>
         <li><h3>Social and video</h3><p>Channel strategy, briefs, scripting templates, YouTube and LinkedIn.</p><a class="link-arrow" href="#social" data-go="social">Social and YouTube</a></li>
-        <li><h3>Leading a team</h3><p>5 writers, with 3 designers as secondary reports. Training, feedback, creative review and sign-off.</p><a class="link-arrow" href="#content-system" data-go="content-system">Content system</a></li>
+        <li><h3>Leading a team</h3><p>Training, feedback, creative review and sign-off.</p><a class="link-arrow" href="#content-system" data-go="content-system">Content system</a></li>
         <li><h3>Content systems and operations</h3><p>Quarterly planning, pipelines, briefs, review frameworks, quality scoring.</p><a class="link-arrow" href="#content-system" data-go="content-system">Content system</a></li>
         <li><h3>PR and executive writing</h3><p>Press coverage for data reports, and ghostwritten posts for the CEO and sales reps.</p><a class="link-arrow" href="#resume" data-go="resume">Resume</a></li>
       </ul>
@@ -602,7 +526,6 @@ td:first-child{font-weight:600;white-space:nowrap}
     <div class="wrap">
       <div class="sec-head">
         <h2 id="pub-h">Published work</h2>
-        <p>Live pages I wrote, and one essay.</p>
       </div>
       <ul class="pubs">
         <li>
@@ -636,7 +559,7 @@ td:first-child{font-weight:600;white-space:nowrap}
         <cite>From <a href="https://www.linkedin.com/pulse/ive-been-thinking-inertia-megha-nanda-xpurc/" target="_blank" rel="noopener">“I’ve been thinking about inertia”</a></cite>
       </blockquote>
       <div class="about-prev">
-        <h2 class="tag" id="abt-h">About</h2>
+        <h2 id="abt-h">About</h2>
         <p>I studied computer science, then went into marketing. Writing for developers comes naturally because of it, and so does treating marketing as a system with inputs, owners and outcomes.</p>
         <a class="link-arrow" href="#about" data-go="about">More about me</a>
       </div>
@@ -650,7 +573,6 @@ td:first-child{font-weight:600;white-space:nowrap}
   <div class="case-head">
     <div class="wrap">
       <a class="link-arrow link-back" href="#work" data-go="home" data-scroll="work">All work</a>
-      <p class="tag">GTM &amp; lead generation</p>
       <h1 tabindex="-1">An AI-startup lead generation system</h1>
       <p class="standfirst">Web scraping is a supplemental need for most companies, which makes buyers hard to find. I designed a system to find and score them, then wrote the outreach. Of 100 founders we contacted, 10 took a call and 2 became customers.</p>
       <dl class="case-meta">
@@ -666,10 +588,10 @@ td:first-child{font-weight:600;white-space:nowrap}
     <section class="results results--4" aria-labelledby="lg-res">
       <h2 id="lg-res">Results</h2>
       <ul>
-        <li><p class="fig-num">~<span data-n="2300" data-sep="1">2,300</span></p><p>AI startups scored for fit, from 0 to 100</p></li>
-        <li><p class="fig-num"><span data-n="100">100</span></p><p>founders contacted, every one from a startup that scored 90</p></li>
-        <li><p class="fig-num"><span data-n="10">10</span></p><p>agreed to a call</p></li>
-        <li><p class="fig-num"><span data-n="2">2</span></p><p>closed deals</p></li>
+        <li><p class="fig-num">~2,300</p><p>AI startups scored for fit, from 0 to 100</p></li>
+        <li><p class="fig-num">100</p><p>founders contacted, every one from a startup that scored 90</p></li>
+        <li><p class="fig-num">10</p><p>agreed to a call</p></li>
+        <li><p class="fig-num">2</p><p>closed deals</p></li>
       </ul>
     </section>
 
@@ -744,8 +666,7 @@ td:first-child{font-weight:600;white-space:nowrap}
     </section>
 
     <nav class="case-next" aria-label="More work">
-      <a href="#revamp" data-go="revamp"><small>Next case study</small>ScrapeHero website revamp</a>
-      <a href="#work" data-go="home" data-scroll="work"><small>Back to</small>All work</a>
+      <a href="#revamp" data-go="revamp"><small>Next case study:</small> ScrapeHero website revamp</a>
     </nav>
   </div>
 </section>
@@ -755,7 +676,6 @@ td:first-child{font-weight:600;white-space:nowrap}
   <div class="case-head on-dark">
     <div class="wrap">
       <a class="link-arrow link-back" href="#work" data-go="home" data-scroll="work">All work</a>
-      <p class="tag">Website &amp; conversion</p>
       <h1 tabindex="-1">ScrapeHero website revamp</h1>
       <p class="standfirst">The website had not been updated in years, and it was hiding the things clients liked most about the company. I rebuilt its structure, messaging and voice.</p>
       <dl class="case-meta">
@@ -771,9 +691,9 @@ td:first-child{font-weight:600;white-space:nowrap}
     <section class="results" aria-labelledby="rv-res">
       <h2 id="rv-res">Results</h2>
       <ul>
-        <li><p class="fig-num">~<span data-n="20">20</span>%</p><p>lower bounce rate on high-intent pages</p></li>
-        <li><p class="fig-num">~<span data-n="35">35</span>%</p><p>fewer dead clicks on the same pages</p></li>
-        <li><p class="fig-num">~25&ndash;<span data-n="30">30</span>%</p><p>more traffic to money pages that had been starved of visibility</p></li>
+        <li><p class="fig-num">~20%</p><p>lower bounce rate on high-intent pages</p></li>
+        <li><p class="fig-num">~35%</p><p>fewer dead clicks on the same pages</p></li>
+        <li><p class="fig-num">~25&ndash;30%</p><p>more traffic to money pages that had been starved of visibility</p></li>
       </ul>
       <p class="small-print">The project began in October 2023, while my title was still Content Writer. I became Content Lead that November and led it from there.</p>
     </section>
@@ -844,8 +764,7 @@ td:first-child{font-weight:600;white-space:nowrap}
     </section>
 
     <nav class="case-next" aria-label="More work">
-      <a href="#content-system" data-go="content-system"><small>Next case study</small>ScrapeHero’s content system</a>
-      <a href="#work" data-go="home" data-scroll="work"><small>Back to</small>All work</a>
+      <a href="#content-system" data-go="content-system"><small>Next case study:</small> ScrapeHero’s content system</a>
     </nav>
   </div>
 </section>
@@ -855,7 +774,6 @@ td:first-child{font-weight:600;white-space:nowrap}
   <div class="case-head on-dark">
     <div class="wrap">
       <a class="link-arrow link-back" href="#work" data-go="home" data-scroll="work">All work</a>
-      <p class="tag">Content systems &amp; SEO</p>
       <h1 tabindex="-1">ScrapeHero’s content system</h1>
       <p class="standfirst">The blog went from one article every few months to 15 to 20 content deliverables a week, across four content types. The same system is still in use, including at sister brands.</p>
       <dl class="case-meta">
@@ -871,8 +789,8 @@ td:first-child{font-weight:600;white-space:nowrap}
     <section class="results" aria-labelledby="cs-res">
       <h2 id="cs-res">Results</h2>
       <ul>
-        <li><p class="fig-num">15&ndash;<span data-n="20">20</span></p><p>content deliverables a week, up from one article every few months</p></li>
-        <li><p class="fig-num">~<span data-n="7.9" data-dec="1">7.9</span>M</p><p>average monthly traffic after a Google update cut it from ~10M to ~3M. About 70% of the loss recovered.</p></li>
+        <li><p class="fig-num">15&ndash;20</p><p>content deliverables a week, up from one article every few months</p></li>
+        <li><p class="fig-num">~7.9M</p><p>average monthly traffic after a Google update cut it from ~10M to ~3M. About 70% of the loss recovered.</p></li>
         <li><p class="fig-num">Still running</p><p>through several hiring cycles, and adopted by sister brands as their content operating system</p></li>
       </ul>
     </section>
@@ -890,10 +808,10 @@ td:first-child{font-weight:600;white-space:nowrap}
       <h2>Four content types, each with a job</h2>
       <div class="case-copy">
         <ul class="types">
-          <li><p class="tag">Top of funnel</p><h3>Technical articles</h3><p>Niche, long-tail keywords. Steady traffic, and proof that we know what we’re doing.</p></li>
-          <li><p class="tag">High intent</p><h3>Cloud content</h3><p>Tutorials for queries like “scrape X website”. Sign-ups for ScrapeHero Cloud, and leads for custom services.</p></li>
-          <li><p class="tag">Bottom of funnel</p><h3>Business articles</h3><p>For decision-makers who will never read a tutorial. These support service sales.</p></li>
-          <li><p class="tag">Widest reach</p><h3>Research reports</h3><p>Data reports built with the analysts, such as mapping a brand’s retail footprint across the US from POI data. Some of the most heavily backlinked pages on the site.</p></li>
+          <li><h3>Technical articles</h3><p class="stage">Top of funnel</p><p>Niche, long-tail keywords. Steady traffic, and proof that we know what we’re doing.</p></li>
+          <li><h3>Cloud content</h3><p class="stage">High intent</p><p>Tutorials for queries like “scrape X website”. Sign-ups for ScrapeHero Cloud, and leads for custom services.</p></li>
+          <li><h3>Business articles</h3><p class="stage">Bottom of funnel</p><p>For decision-makers who will never read a tutorial. These support service sales.</p></li>
+          <li><h3>Research reports</h3><p class="stage">Widest reach</p><p>Data reports built with the analysts, such as mapping a brand’s retail footprint across the US from POI data. Some of the most heavily backlinked pages on the site.</p></li>
         </ul>
         <p>The ratio between them matters. Lean too hard on one category and the rest of the picture goes missing.</p>
       </div>
@@ -964,8 +882,7 @@ td:first-child{font-weight:600;white-space:nowrap}
     </section>
 
     <nav class="case-next" aria-label="More work">
-      <a href="#social" data-go="social"><small>Next case study</small>Earning an audience before selling to it</a>
-      <a href="#work" data-go="home" data-scroll="work"><small>Back to</small>All work</a>
+      <a href="#social" data-go="social"><small>Next case study:</small> Earning an audience before selling to it</a>
     </nav>
   </div>
 </section>
@@ -975,7 +892,6 @@ td:first-child{font-weight:600;white-space:nowrap}
   <div class="case-head on-dark">
     <div class="wrap">
       <a class="link-arrow link-back" href="#work" data-go="home" data-scroll="work">All work</a>
-      <p class="tag">Social &amp; video</p>
       <h1 tabindex="-1">Earning an audience before selling to it</h1>
       <p class="standfirst">Web scraping is a niche, technical service with a small natural audience on social. I led with data people wanted to share and brought the product in later. Annual YouTube views went from 2K to 150K.</p>
       <dl class="case-meta">
@@ -991,8 +907,8 @@ td:first-child{font-weight:600;white-space:nowrap}
     <section class="results" aria-labelledby="so-res">
       <h2 id="so-res">Results</h2>
       <ul>
-        <li><p class="fig-num">2K <span class="arrow">&rarr;</span> <span data-n="150">150</span>K</p><p>annual YouTube views</p></li>
-        <li><p class="fig-num"><span data-n="400">400</span>K+</p><p>impressions per post on research-driven distribution with the data team</p></li>
+        <li><p class="fig-num">2K <span class="arrow">&rarr;</span> 150K</p><p>annual YouTube views</p></li>
+        <li><p class="fig-num">400K+</p><p>impressions per post on research-driven distribution with the data team</p></li>
         <li><p class="fig-num">Zero paid</p><p>consistent inbound leads from LinkedIn, grown organically</p></li>
       </ul>
     </section>
@@ -1034,8 +950,7 @@ td:first-child{font-weight:600;white-space:nowrap}
     </section>
 
     <nav class="case-next" aria-label="More work">
-      <a href="#lead-gen" data-go="lead-gen"><small>Next case study</small>An AI-startup lead generation system</a>
-      <a href="#work" data-go="home" data-scroll="work"><small>Back to</small>All work</a>
+      <a href="#lead-gen" data-go="lead-gen"><small>Next case study:</small> An AI-startup lead generation system</a>
     </nav>
   </div>
 </section>
@@ -1044,7 +959,6 @@ td:first-child{font-weight:600;white-space:nowrap}
 <section class="view" data-view="about" hidden>
   <div class="wrap page-head">
     <div class="patch patch--page" aria-hidden="true"></div>
-    <p class="tag">About</p>
     <h1 tabindex="-1">I studied computer science. Then I went into <em>marketing</em>.</h1>
   </div>
   <div class="wrap case-body" style="padding-top:0">
@@ -1098,7 +1012,6 @@ td:first-child{font-weight:600;white-space:nowrap}
 <section class="view" data-view="resume" hidden>
   <div class="wrap page-head">
     <div class="patch patch--page" aria-hidden="true"></div>
-    <p class="tag">Resume</p>
     <h1 tabindex="-1">Megha Nanda</h1>
     <p class="standfirst">Content and marketing strategist with four years of experience. I built ScrapeHero’s content system from scratch and owned SEO, AEO, brand, website UX, social, lead generation and team operations at the same time. Right now I’m focused on getting products discovered, trusted and cited in LLMs, AI search and developer communities, as well as ranked on Google.</p>
     <a class="btn btn--ext" href="https://drive.google.com/file/d/1HL4phe0loXBj53Shk1E7xJ7KllLLw414/view?usp=sharing" target="_blank" rel="noopener">View or download my resume</a>
@@ -1251,7 +1164,7 @@ td:first-child{font-weight:600;white-space:nowrap}
   <div class="wrap">
     <div class="contact-main">
       <h2 id="contact-h" tabindex="-1">Want to talk? <em>Grab 30 minutes.</em></h2>
-      <p>Share a thought, ask a question, talk through a project, hire me, or get a longer walkthrough of my work. Whatever it is, book a call or send an email.</p>
+      <p>Share a thought, ask a question, talk through a project, hire me, or get a longer walkthrough of my work.</p>
       <a class="btn btn--light" href="https://calendly.com/meghanandaj/30min" target="_blank" rel="noopener">Book a 30-minute call</a>
       <div class="mail">
         <a class="mail-addr" id="mail-addr" href="mailto:meghanandaj@gmail.com">meghanandaj@gmail.com</a>
@@ -1261,8 +1174,6 @@ td:first-child{font-weight:600;white-space:nowrap}
     </div>
     <nav class="contact-links" aria-label="Contact links">
       <a href="https://www.linkedin.com/in/meghanandaj/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="#resume" data-go="resume">Resume</a>
-      <a href="#work" data-go="home" data-scroll="work">Selected work</a>
     </nav>
     <p class="colophon"><span>&copy; 2026 Megha Nanda</span><span>Set in Cardo and Hind Mysuru</span></p>
   </div>
@@ -1345,33 +1256,6 @@ td:first-child{font-weight:600;white-space:nowrap}
     if(e.state && e.state.v){ show(e.state.v, e.state.s); }
     else { route(location.hash); }
   });
-
-  /* numbers count up once, the first time they scroll into view.
-     The final value is already in the markup, so nothing is lost without JS. */
-  function fmt(v, dec, sep){
-    var s = v.toFixed(dec);
-    return sep ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : s;
-  }
-  function count(el){
-    var target = parseFloat(el.getAttribute('data-n'));
-    var dec = +(el.getAttribute('data-dec') || 0), sep = el.hasAttribute('data-sep');
-    var t0 = null, dur = 1100;
-    function step(t){
-      if(t0 === null) t0 = t;
-      var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = fmt(p < 1 ? target * e : target, dec, sep);
-      if(p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-  if('IntersectionObserver' in window && !reduce){
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){ count(en.target); io.unobserve(en.target); }
-      });
-    }, {threshold:.6});
-    Array.prototype.forEach.call(document.querySelectorAll('[data-n]'), function(n){ io.observe(n); });
-  }
 
   /* copy email */
   var copyBtn = document.getElementById('mail-copy');
